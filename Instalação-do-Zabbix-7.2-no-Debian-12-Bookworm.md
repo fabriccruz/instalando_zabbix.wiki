@@ -1,5 +1,5 @@
-Pré-requisito:
-Debian 12 (Bookworm)
+# Pré-requisito:
+# Debian 12 (Bookworm)
 
 Os comandos para instalação do Zabbix foram retirados do site oficial do zabbix  https://www.zabbix.com/download
 
